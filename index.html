@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>郑梓豪 — 私有化 AI 与全栈工程交付</title>
+  <meta name="description" content="郑梓豪，2 年全栈与 AI 应用落地工程师。独立承接企业私有化 ChatBI 智能问数、RAG 检索调优、LangGraph/MCP 多智能体工作流、本地 Word 合同审查与全栈 MVP 交付。">
+  <link rel="stylesheet" href="assets/menu.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/menu.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="ts-foldout" id="top">
+    <nav class="menu" data-ts-menu aria-label="主导航">
+      <a href="#top" rel="home">郑梓豪</a>
+      <a href="#services">服务与报价</a>
+      <a href="#datapilot">问数架构</a>
+      <a href="#rag-proof">检索调优</a>
+      <a href="#delivery">交付案例</a>
+      <a href="#estimator">在线估价</a>
+      <a href="#contact" data-ts-keep>发起评估</a>
+    </nav>
+
+    <h1 class="title">私有化 AI 与全栈工程交付</h1>
+    <p class="context">
+      独立承接企业智能问数（ChatBI）、知识库 RAG 防幻觉调优、LangGraph / MCP 多智能体工作流与前后端一体化落地。坚持规则先于模型，源码、测试集与 Docker 部署全包。
+    </p>
+
+    <div class="work" aria-label="两项核心工程蓝图">
+      <article class="fold-leaf fold-leaf--left">
+        <h2 class="leaf-title">内网零出境问数（DataPilot）</h2>
+        <svg class="leaf-svg" viewBox="0 0 420 175" role="img" aria-label="DataPilot 问数架构图：自然语言经 Schema 召回、内网 vLLM 生成 SQL 后进入 sqlglot AST 安全拦截与租户过滤，闭环执行">
+          <rect x="6" y="12" width="116" height="48" rx="4" fill="#f4f2ec" stroke="#16181b" stroke-width="1.4"/>
+          <text x="64" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">自然语言提问</text>
+          <line x1="122" y1="36" x2="148" y2="36" stroke="#184e59" stroke-width="1.6"/>
+          <rect x="148" y="12" width="124" height="48" rx="4" fill="#e4eff1" stroke="#184e59" stroke-width="1.4"/>
+          <text x="210" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">口径混合召回</text>
+          <line x1="272" y1="36" x2="296" y2="36" stroke="#184e59" stroke-width="1.6"/>
+          <rect x="296" y="12" width="118" height="48" rx="4" fill="#f4f2ec" stroke="#16181b" stroke-width="1.4"/>
+          <text x="355" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">内网 vLLM</text>
+
+          <line x1="355" y1="60" x2="355" y2="90" stroke="#184e59" stroke-width="1.6"/>
+          <rect x="196" y="90" width="218" height="52" rx="4" fill="#184e59"/>
+          <text x="305" y="121" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff" font-family="sans-serif">sqlglot AST 租户行级拦截</text>
+
+          <line x1="196" y1="116" x2="170" y2="116" stroke="#184e59" stroke-width="1.6"/>
+          <rect x="6" y="90" width="164" height="52" rx="4" fill="#e3f0ea" stroke="#1d5c42" stroke-width="1.4"/>
+          <text x="88" y="121" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">自修正 25/25 通过</text>
+        </svg>
+        <p class="leaf-footer">留出集 100% 准确 · 后端 307 项测试全绿</p>
+      </article>
+
+      <article class="fold-leaf fold-leaf--right">
+        <h2 class="leaf-title">多智能体与 HITL 安全护栏</h2>
+        <svg class="leaf-svg" viewBox="0 0 420 175" role="img" aria-label="多智能体安全护栏架构图：Guardrail 入口拦截后经 Supervisor 路由至 MCP 检索或 HITL 人工审批落盘挂起">
+          <rect x="6" y="12" width="132" height="48" rx="4" fill="#f4f2ec" stroke="#16181b" stroke-width="1.4"/>
+          <text x="72" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">Guardrail 脱敏</text>
+          <line x1="138" y1="36" x2="164" y2="36" stroke="#16181b" stroke-width="1.5"/>
+          <rect x="164" y="12" width="122" height="48" rx="4" fill="#e4eff1" stroke="#184e59" stroke-width="1.4"/>
+          <text x="225" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">Supervisor</text>
+          <line x1="286" y1="36" x2="310" y2="36" stroke="#16181b" stroke-width="1.5"/>
+          <rect x="310" y="12" width="104" height="48" rx="4" fill="#f4f2ec" stroke="#16181b" stroke-width="1.4"/>
+          <text x="362" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">MCP 工具</text>
+
+          <line x1="225" y1="60" x2="296" y2="90" stroke="#8c3f2b" stroke-width="1.6"/>
+          <rect x="206" y="90" width="208" height="52" rx="4" fill="#f6e7e2" stroke="#8c3f2b" stroke-width="1.4"/>
+          <text x="310" y="121" text-anchor="middle" font-size="14" font-weight="600" fill="#8c3f2b" font-family="sans-serif">HITL 落盘挂起人工审批</text>
+
+          <line x1="206" y1="116" x2="180" y2="116" stroke="#16181b" stroke-width="1.5"/>
+          <rect x="6" y="90" width="174" height="52" rx="4" fill="#f4f2ec" stroke="#16181b" stroke-width="1.4"/>
+          <text x="93" y="121" text-anchor="middle" font-size="14" font-weight="600" fill="#16181b" font-family="sans-serif">断点续跑 · 审计链</text>
+        </svg>
+        <p class="leaf-footer">累计 750+ 自动化测试 · 全栈 0 到 1 部署</p>
+      </article>
+    </div>
+
+    <div class="action">
+      <a class="ts-button" href="#estimator">估算项目周期与预算</a>
+    </div>
+  </header>
+
+  <main class="ts-flow">
+    <!-- Section 2: Service packages -->
+    <section class="piece-2" id="services" aria-labelledby="services-title">
+      <div class="context">
+        <p class="lead-statement" id="services-title">四类标准化可交付服务，直接按业务结果定价，不卖套壳 Demo。</p>
+        <p>点击下方任意服务行，可查看具体包含的源码、测试门禁与交付边界。所有项目均由我本人独立负责架构、前后端开发与容器部署，省去外包公司沟通损耗。</p>
+      </div>
+
+      <div class="work">
+        <div class="preview-card" id="service-preview" aria-live="polite">
+          <h3 id="preview-title">企业私有化智能问数（ChatBI）</h3>
+          <p id="preview-desc">基于开源底座 DataPilot 定制，直连企业 PostgreSQL / MySQL / DuckDB，解决传统查数依赖写 SQL 与敏感数据不敢上公网的痛点。</p>
+          <ul class="deliverables-list" id="preview-items">
+            <li>自然语言问数 + Schema/业务口径混合召回 + 失败自动反思修正</li>
+            <li>sqlglot 语法树拦截危险语句、屏蔽敏感列、自动注入租户行级过滤</li>
+            <li>支持内网 vLLM 部署与 Docker Compose 一键交付，附带测试验收集</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="records">
+        <div class="table-wrap">
+          <table class="service-table">
+            <thead>
+              <tr>
+                <th>服务方案</th>
+                <th>解决的核心问题</th>
+                <th>交付周期</th>
+                <th>参考报价（人民币）</th>
+              </tr>
+            </thead>
+            <tbody id="service-rows">
+              <tr class="is-active" data-service="chatbi" tabindex="0">
+                <td>
+                  <span class="service-name">企业私有化智能问数（ChatBI）</span>
+                  <span class="service-sub">FastAPI · LangGraph · Next.js · sqlglot · vLLM</span>
+                </td>
+                <td>业务/老板自然语言查库、归因分析，同时守住权限与内网零出境底线</td>
+                <td>2 – 4 周</td>
+                <td class="price-cell">15,000 – 50,000 元</td>
+              </tr>
+              <tr data-service="rag" tabindex="0">
+                <td>
+                  <span class="service-name">知识库 RAG 调优与本地合同审查</span>
+                  <span class="service-sub">BGE-M3 · BM25 · RRF · Word XML 无损批注</span>
+                </td>
+                <td>解决 Dify/常规知识库查不准、幻觉多，或离线合同风险审阅并精准批注原 Word</td>
+                <td>1 – 3 周</td>
+                <td class="price-cell">5,000 – 25,000 元</td>
+              </tr>
+              <tr data-service="agent" tabindex="0">
+                <td>
+                  <span class="service-name">业务流 Multi-Agent / MCP / ComfyUI 定制</span>
+                  <span class="service-sub">LangGraph · 官方 MCP SDK 2.x · HITL · ComfyUI</span>
+                </td>
+                <td>跨境电商选品补货、带人工审批的内部自动化流程、批量商拍/视频工作流</td>
+                <td>1 – 3 周</td>
+                <td class="price-cell">4,000 – 20,000 元</td>
+              </tr>
+              <tr data-service="mvp" tabindex="0">
+                <td>
+                  <span class="service-name">全栈 MVP / POC 原型与多模态小单</span>
+                  <span class="service-sub">FastAPI · Vue 3 / Next.js · YOLO11n · OpenCV</span>
+                </td>
+                <td>快速验证产品想法、科研/工业视觉 Demo、现有系统接口集成与 Docker 上线</td>
+                <td>3 – 7 天</td>
+                <td class="price-cell">2,000 – 8,000 元</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Choice (DataPilot vs Regular ChatBI) -->
+    <section class="piece-3" id="datapilot" aria-labelledby="datapilot-title">
+      <h2 class="heading" id="datapilot-title">同样是自然语言查库，生产级差在哪</h2>
+
+      <div class="context">
+        <p>很多团队花几天把表结构丢给大模型就能跑出问数 Demo，但一进真实业务就卡在 SQL 幻觉、跨租户越权和敏感明细出境三个坑里。右侧固定对比常规做法与开源项目 <strong>DataPilot</strong> 的真实工程实现。</p>
+        <div class="switch-controls" role="group" aria-label="切换右侧对比视角">
+          <button type="button" class="switch-btn" data-compare="security" aria-pressed="true">权限与数据边界</button>
+          <button type="button" class="switch-btn" data-compare="accuracy" aria-pressed="false">准确率与口径自修正</button>
+          <button type="button" class="switch-btn" data-compare="latency" aria-pressed="false">私有化延迟优化</button>
+        </div>
+        <a class="repo-link" href="https://github.com/saver-user/datapilot-chatbi" target="_blank" rel="noopener noreferrer">查看 DataPilot 开源代码（GitHub） →</a>
+      </div>
+
+      <div class="work">
+        <div class="compare-panel" id="datapilot-panel">
+          <div class="compare-head">
+            <h3 id="dp-head">DataPilot 生产方案：AST 语法树强拦截 + 内网闭环</h3>
+            <span class="mono-stat" id="dp-stat">留出集 25/25 (100%)</span>
+          </div>
+          <p id="dp-desc" class="leaf-note">不靠 Prompt 祈祷模型听话，用确定性代码解析每一条生成的 SQL，强制注入租户隔离条件并剥离敏感字段。</p>
+          <pre class="code-block" id="dp-code"><code># sqlglot AST 语法层强校验示例思路
+1. 仅放行 SELECT，直接拒绝 DROP / UPDATE / DELETE / UNION 越权
+2. 自动扫描敏感列清单，命中即屏蔽或脱敏
+3. 向查询 AST 自动注入 WHERE tenant_id = :current_tenant
+4. /health/llm 代码层强校验内网地址，明细不发往公网模型</code></pre>
+        </div>
+      </div>
+
+      <div class="other">
+        <div class="compare-panel compare-panel--other" id="baseline-panel">
+          <div class="compare-head">
+            <h3 id="base-head">常规套壳 ChatBI 的常见翻车点</h3>
+            <span class="mono-stat mono-stat--warn" id="base-stat">仅靠 Prompt 约束</span>
+          </div>
+          <ul class="fact-list" id="base-list">
+            <li>通过提示词要求“只能查当前部门数据”，极易被诱导绕过导致越权查全表。</li>
+            <li>直接把查询结果明细回传公网商用 API 做总结，法务与信息安全评审直接打回。</li>
+            <li>缺少 Golden SQL 飞轮与自动化回归测试，一改表结构全线报错。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Detail Crop (Industrial RAG proof) -->
+    <section class="piece-4" id="rag-proof" aria-labelledby="rag-title">
+      <div class="work">
+        <div class="chart-frame">
+          <h2 id="rag-title">RAG 检索调优：MRR@5 达 0.9430</h2>
+          <p class="chart-sub">实测数据来自开源项目 <code>robot-maintenance-assistant</code>（30 例离线评测集：均分 0.965 / 通过率 90% / 零硬失败）。</p>
+          <svg viewBox="0 0 760 220" class="leaf-svg" role="img" aria-label="RAG 检索指标对比柱状图：纯语义检索基线 MRR@5 为 0.7939，引入故障码 3 倍关键词加权、BM25 与 Chroma 混合召回及 RRF 重排后提升至 0.9430，相对提升 18.8%">
+            <line x1="210" y1="26" x2="210" y2="178" stroke="#b6afa0" stroke-width="1"/>
+            <line x1="210" y1="178" x2="720" y2="178" stroke="#b6afa0" stroke-width="1"/>
+
+            <!-- Grid lines -->
+            <line x1="337" y1="26" x2="337" y2="178" stroke="#e4e0d5" stroke-dasharray="4 4"/>
+            <line x1="465" y1="26" x2="465" y2="178" stroke="#e4e0d5" stroke-dasharray="4 4"/>
+            <line x1="592" y1="26" x2="592" y2="178" stroke="#e4e0d5" stroke-dasharray="4 4"/>
+            <line x1="720" y1="26" x2="720" y2="178" stroke="#e4e0d5" stroke-dasharray="4 4"/>
+
+            <!-- Bar 1: Baseline -->
+            <text x="196" y="70" text-anchor="end" font-size="13" fill="#4b5058" font-family="sans-serif">优化前（常规语义召回）</text>
+            <rect x="210" y="48" width="405" height="32" rx="3" fill="#b8c4c7"/>
+            <text x="626" y="69" font-size="14" font-weight="600" fill="#4b5058" font-family="monospace">0.7939</text>
+
+            <!-- Bar 2: Tuned -->
+            <text x="196" y="132" text-anchor="end" font-size="13" font-weight="600" fill="#16181b" font-family="sans-serif">混合召回 + 3×加权 + RRF</text>
+            <rect x="210" y="110" width="481" height="32" rx="3" fill="#184e59"/>
+            <text x="700" y="131" font-size="14" font-weight="700" fill="#184e59" font-family="monospace">0.9430</text>
+
+            <!-- Delta annotation -->
+            <rect x="485" y="12" width="142" height="24" rx="3" fill="#e3f0ea"/>
+            <text x="556" y="28" text-anchor="middle" font-size="12" font-weight="600" fill="#1d5c42" font-family="monospace">净提升 +18.8%</text>
+
+            <!-- Axis ticks -->
+            <text x="210" y="198" text-anchor="middle" font-size="11.5" fill="#6a707a" font-family="monospace">0.00</text>
+            <text x="337" y="198" text-anchor="middle" font-size="11.5" fill="#6a707a" font-family="monospace">0.25</text>
+            <text x="465" y="198" text-anchor="middle" font-size="11.5" fill="#6a707a" font-family="monospace">0.50</text>
+            <text x="592" y="198" text-anchor="middle" font-size="11.5" fill="#6a707a" font-family="monospace">0.75</text>
+            <text x="720" y="198" text-anchor="middle" font-size="11.5" fill="#6a707a" font-family="monospace">1.00</text>
+          </svg>
+        </div>
+      </div>
+
+      <p class="context">
+        针对设备型号、故障码、合同条款编号容易被纯向量检索稀释的痛点，通过 <strong>BM25 + 向量混合召回、关键实体加权、RRF 重排与越界引用自动剥离</strong>，在证据不足时主动转人工。配套 141 项 Pytest 与 20 项 Playwright E2E 回归门禁。
+        <a class="repo-link" href="https://github.com/saver-user/robot-maintenance-assistant" target="_blank" rel="noopener noreferrer">查看工业多模态助手源码 →</a>
+      </p>
+    </section>
+
+    <!-- Section 5: Commercial delivery spread -->
+    <section class="piece-5" id="delivery" aria-label="商业交付与技术沉淀案例">
+      <div class="work">
+        <div class="spread-editorial">
+          <article class="spread-lead">
+            <span class="spread-meta">2026.02 – 2026.12 · 跨境电商经营平台</span>
+            <h3>CrossPilot 多智能体经营工作台</h3>
+            <p>独立主导需求拆解、多智能体架构与全栈容器交付，打通选品、7/14/30 天销量预测、海运+空运最优拆单补货、头程物流节点与单品利润分析。</p>
+            <p>基于官方 MCP Python SDK 2.x 暴露 11 个只读工具，高风险补货与选品评审通过 LangGraph <code>interrupt()</code> 落盘挂起审批，联动 ComfyUI 编排文生图与短视频素材流。</p>
+            <div class="spread-proof">275 项自动化测试（核心覆盖率 ≥ 70%） · 7 套 62 用例离线评测 100% 通过 · K8s 滚动发布与自动回滚</div>
+          </article>
+
+          <div class="spread-stack">
+            <article class="spread-sub">
+              <span class="spread-meta">2025.06 – 2026.02 · 强合规医疗大健康</span>
+              <h3>LifeHealth 全生命周期大健康 AI 平台</h3>
+              <p>以“确定性临床量表规则引擎 + 专科 Agent + 独立质检与健康管理师 HITL 复核”彻底隔离计分幻觉与越界处方，配套 Vue 3 + ECharts 适老看板与字段级加密。</p>
+              <div class="spread-proof">224 项红旗急症 100% 检出/特异度 · 46 项 Playwright E2E 回归</div>
+            </article>
+
+            <article class="spread-sub">
+              <span class="spread-meta">2025 – 2026 · 离线隐私与端侧沉淀</span>
+              <h3>本地合同审查 Word 无损精准批注</h3>
+              <p>零外网执行采购合同 Playbook 规则初筛 + OCR + 本地量化模型复核，攻克 Word 底层 XML Run 拆分难题，在不破坏原排版下将风险批注精准锚定到原合同对应字符；同步跑通 QLoRA → 蒸馏 → GGUF → vLLM 与 Qwen3-ASR 离线部署。</p>
+              <div class="spread-proof">消费级显卡离线可运行 · 完整保留原始 Word 排版</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Technical stack index -->
+    <section class="piece-6" id="stack" aria-labelledby="stack-title">
+      <h2 class="heading" id="stack-title">工程技术栈与交付覆盖面</h2>
+      <div class="records">
+        <dl class="index-list">
+          <div class="index-row">
+            <dt>多 Agent 与协议</dt>
+            <dd>LangGraph、LangChain、Dify、官方 MCP Python SDK 2.x（HTTP & Stdio）、Checkpointer 状态持久化、HITL 人工审批、Text2SQL（sqlglot AST）、Langfuse / LangSmith。</dd>
+          </div>
+          <div class="index-row">
+            <dt>RAG 与私有推理</dt>
+            <dd>BGE-M3 + BM25 混合召回、RRF 融合、Reranker 重排、PostgreSQL (pgvector HNSW)、Milvus、Chroma、PyMuPDF / python-docx、vLLM 私有化部署、QLoRA 微调与 GGUF 量化。</dd>
+          </div>
+          <div class="index-row">
+            <dt>多模态与 AIGC</dt>
+            <dd>OpenCV、OCR / 截图双路径解析、YOLO11n、PatchCore / ORB-SSIM 异常热力图、视觉大模型（VLM）、Qwen3-ASR 语音转写、FFmpeg 抽帧、ComfyUI 工作流编排。</dd>
+          </div>
+          <div class="index-row">
+            <dt>全栈与质量门禁</dt>
+            <dd>Python（FastAPI / asyncio / SQLAlchemy 2.0）、Go、TypeScript、React / Next.js 14、Vue 3 / Vite / ECharts、PostgreSQL / Redis / MinIO、Docker / K8s / CI/CD、pytest 与 Playwright E2E。</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Section 7: Role & collaboration terms -->
+    <section class="piece-7" aria-labelledby="terms-title">
+      <h2 class="heading" id="terms-title">合作方式与验收底线，开工前说清楚</h2>
+      <div class="context">
+        <ul class="principle-list">
+          <li>
+            <strong>客观评测集作为验收标准</strong>
+            <span>AI 效果不靠主观扯皮。开工前共同约定 30–50 条核心测试样本与自动化回归用例，达标即视为交付合格。</span>
+          </li>
+          <li>
+            <strong>里程碑分期结算，降低双方风险</strong>
+            <span>默认 35% 预付款启动 → 核心流程可演示付 35% → 验收部署交付全套源码与文档付 30% 尾款；支持程序员客栈等平台托管或按周远程协作。</span>
+          </li>
+          <li>
+            <strong>算力与 API 费用透明剥离</strong>
+            <span>第三方大模型 API Token、云主机或 GPU 费用由甲方账号直付，不赚资源差价，且交付文档包含完整的缓存与降本方案。</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 8: Interactive Scope Estimator (Shortlist) -->
+    <section class="piece-8" id="estimator" aria-labelledby="estimator-title">
+      <h2 class="heading" id="estimator-title">勾选你的需求，生成参考报价与周期</h2>
+
+      <div class="work">
+        <div class="estimator-box">
+          <div class="estimator-options" id="estimator-options">
+            <label class="option-item">
+              <input type="checkbox" value="chatbi" data-min="12000" data-max="28000" data-days-min="10" data-days-max="20" data-label="企业智能问数（ChatBI / Text2SQL + sqlglot 权限）" checked>
+              <div>
+                <strong>企业智能问数（ChatBI / Text2SQL）</strong>
+                <span>多数据源连接、口径召回、sqlglot 权限隔离与失败自修正</span>
+              </div>
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" value="rag" data-min="5000" data-max="16000" data-days-min="5" data-days-max="12" data-label="知识库 RAG 搭建或准确率调优（混合召回 + 重排 + 溯源）">
+              <div>
+                <strong>知识库 RAG 搭建或准确率调优</strong>
+                <span>PDF/Word 解析、BM25 + 向量混合召回、RRF 重排与引用校验</span>
+              </div>
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" value="agent" data-min="6000" data-max="18000" data-days-min="5" data-days-max="14" data-label="多智能体工作流 / MCP / HITL 人工审批流">
+              <div>
+                <strong>多智能体工作流 / MCP / 人工审批流</strong>
+                <span>LangGraph 或 Dify 编排、外部 API / ERP 工具调用与断点续跑</span>
+              </div>
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" value="contract" data-min="6000" data-max="15000" data-days-min="5" data-days-max="10" data-label="本地离线合同审查与 Word 无损精准批注">
+              <div>
+                <strong>本地离线合同审查与 Word 精准批注</strong>
+                <span>Playbook 规则初筛 + 本地模型复核 + 保留原排版的 Word 批注锚定</span>
+              </div>
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" value="frontend" data-min="4000" data-max="12000" data-days-min="4" data-days-max="10" data-label="前后端交互工作台 + Docker 私有化部署" checked>
+              <div>
+                <strong>Web 工作台前端 + Docker 私有化部署</strong>
+                <span>Vue 3 / Next.js 流式交互界面、登录权限与一键容器部署脚本</span>
+              </div>
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" value="eval" data-min="2500" data-max="6000" data-days-min="2" data-days-max="5" data-label="离线评测集与自动化回归测试门禁（pytest / Playwright）">
+              <div>
+                <strong>离线评测集与自动化测试门禁</strong>
+                <span>定制验收测试集、核心接口单测与 Playwright E2E 冒烟回归</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="estimator-summary" aria-live="polite">
+            <div>
+              <p class="summary-label">参考开发报价区间（不含大模型 API 与服务器费）</p>
+              <p class="summary-price" id="est-price">16,000 – 40,000 元</p>
+              <p class="summary-meta" id="est-days">预估交付周期：14 – 30 个工作日（支持拆分为 1 周首期 MVP）</p>
+              <p class="summary-meta" id="est-milestone">建议付款节点：预付 35% / 演示验收 35% / 交付源码部署 30%</p>
+            </div>
+            <div>
+              <p class="summary-terms">注：以上为个人独立交付估算参考，实际报价以 15 分钟需求沟通后确认的功能清单为准。</p>
+              <div class="estimator-actions">
+                <button type="button" class="ts-button" id="copy-brief-btn">复制需求评估单</button>
+                <a class="ts-button ts-button--ghost" id="mailto-brief-link" href="mailto:3585428314z@gmail.com">带清单发邮件</a>
+              </div>
+              <div class="copy-feedback" id="brief-feedback" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="action">
+        <span class="action-note">也可按周 / 按人天远程驻场协作（800 – 1,200 元/人天，视复杂度面议）。</span>
+      </div>
+    </section>
+
+    <!-- Section 9: Contact & Enquiry -->
+    <section class="piece-9" id="contact" aria-labelledby="contact-title">
+      <h2 class="heading" id="contact-title">有明确需求或想先聊可行性，直接联系</h2>
+      <p class="context">
+        发送你的业务场景、现有数据形态和期望上线时间，我会在 12 小时内回复初步技术方案、工期拆分和明确报价。支持远程协作，深圳及周边可约面谈。
+      </p>
+      <div class="action">
+        <div class="contact-grid">
+          <a class="ts-button" id="direct-email-btn" href="mailto:3585428314z@gmail.com?subject=%E9%A1%B9%E7%9B%AE%E5%90%88%E4%BD%9C%E8%AF%84%E4%BC%B0">发送邮件沟通</a>
+          <button type="button" class="ts-button ts-button--ghost" data-copy="3585428314z@gmail.com">复制邮箱</button>
+          <button type="button" class="ts-button ts-button--ghost" data-copy="18307998739">复制手机 / 微信</button>
+          <a class="ts-button ts-button--ghost" href="https://github.com/saver-user" target="_blank" rel="noopener noreferrer">访问 GitHub</a>
+        </div>
+        <div class="copy-feedback" id="contact-feedback" role="status"></div>
+        <div class="contact-meta">
+          <span>邮箱：3585428314z@gmail.com</span>
+          <span>手机/微信：183 0799 8739</span>
+          <span>GitHub：github.com/saver-user</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>郑梓豪 · AI 应用与全栈独立工程交付</span>
+    <span>所有案例与实测指标均来自本人实际交付与公开开源仓库</span>
+  </footer>
+</body>
+</html>
